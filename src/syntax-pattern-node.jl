@@ -1477,4 +1477,3 @@ Base.show(io::IO, ::MIME"text/x.sexpression", node::SyntaxPatternNode; show_kind
     _show_syntax_pattern_node_sexpr(io, node, show_kind)
 Base.show(io::IO, node::SyntaxPatternNode) =
     _show_syntax_pattern_node_sexpr(io, node, false)
-Base.show(io::IO, ::Type{SyntaxPatternNode}) = print(io, "SyntaxPatternNode")

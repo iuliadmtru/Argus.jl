@@ -299,7 +299,6 @@ function Base.show(io::IO, b::Binding)
     end
     print(io, ")")
 end
-Base.show(io::IO, ::Type{Binding{S, B}}) where {S, B} = print(io, "Binding")
 
 function _show_bindings(io::IO, bs, outer_indent)
     println(io)
