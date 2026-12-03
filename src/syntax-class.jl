@@ -215,7 +215,6 @@ function Base.show(io::IO, ::MIME"text/plain", sc::SyntaxClass)
         end
     end
 end
-Base.show(io::IO, ::Type{SyntaxClassRegistry}) = print(io, "SyntaxClassRegistry")
 
 # Errors
 # ======

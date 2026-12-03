@@ -420,8 +420,6 @@ function Base.show(io::IO, hook::RuleHook)
     println(io, post_check)
 end
 
-Base.show(io::IO, ::Type{RuleHookRegistry}) = print(io, "RuleHookRegistry")
-
 # Utils
 # -----
 
@@ -1882,8 +1880,6 @@ function Base.show(io::IO, ::MIME"text/plain", res::RuleMatchResult)
         show(io, fails[end])
     end
 end
-
-Base.show(io::IO, ::Type{RuleGroupMatchResult}) = "RuleGroupMatchResult"
 
 function Base.summary(io::IO, res::RuleGroupMatchResult)
     entries_no = length(res) == 1 ? "entry" : "entries"
